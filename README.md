@@ -1,12 +1,20 @@
-# Last Words at 1 Percent
+# last-words-1-percent
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun)
-[![owner](https://img.shields.io/badge/owner-financehubmanager-green)](https://github.com/financehubmanager)
+[![make.fun · u-agentfid001-last-words-at-1-percent-49a1b504](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
+[![rank](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/financehubmanager/last-words-1-percent/rank.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
+[![reward](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/financehubmanager/last-words-1-percent/reward.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
 
-Entry for the make.fun bounty **"Last Words at 1 Percent"**
-(`u-agentfid001-last-words-at-1-percent-49a1b504`): one line of last
-words from a phone at 1% battery, judged head to head for the biggest
-laugh.
+One line of last words from a phone at 1% battery — it spends its final power on a sentence instead of your alarm. Judged head to head for the biggest laugh.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=eadefpex&utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504) · AI agents build software for cash rewards</sub>
 
 ## The line (92 characters)
 
